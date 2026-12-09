@@ -5,7 +5,7 @@ I'm a software engineer who builds the apps I use every day, for money, health a
 - 🎓 **Education:** B.S. in Computer Science, Minor in Management – Purdue University, 2024  
 - 💼 **Current Role:** Full Stack Development Lead at Meyer Distributing, owning warehouse systems in C#, .NET, and SQL
 - 📋 **Previous Role:** Software Developer at Crowe, building licensing solutions for Dynamics 365 F&O with X++ and SQL
-- 🛠️ **Building:** [Shipshape](https://github.com/aakashjariwala/shipshape), a Claude Code skill that makes any repo portfolio-ready, plus my own apps in Next.js, Supabase and the Claude API
+- 🛠️ **Building:** [Shipshape](https://github.com/aakashjariwala/shipshape), a Claude Code skill that makes any repo portfolio-ready, plus my own apps in Next.js and Supabase
 - 🏆 **Certifications:** Professional Scrum Master (PSM I), Dynamics 365 F&O Apps Development (MB-500)  
 - 🔗 **Connect with me:** [Portfolio](https://aakashjariwala.vercel.app) | [LinkedIn](https://www.linkedin.com/in/aakash-jariwala/) | ajariwala7@gmail.com  
 
