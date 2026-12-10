@@ -11,4 +11,4 @@ I'm a software engineer who builds the apps I use every day, for money, health a
 
 ## 😸 GitHub Highlights
 
-My newest apps are private because they hold my own data, so I show them as [case studies on my portfolio](https://aakashjariwala.vercel.app). The **pinned projects** below are full-stack apps from class projects, extracurricular clubs, and hackathons.
+My newest apps are private because they hold my own data, so I show them as [case studies on my portfolio](https://aakashjariwala.com). The **pinned projects** below are full-stack apps from class projects, extracurricular clubs, and hackathons.
