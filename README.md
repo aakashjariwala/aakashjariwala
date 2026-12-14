@@ -7,7 +7,7 @@ I'm a software engineer who builds the apps I use every day, for money, health a
 - 📋 **Previous Role:** Software Developer at Crowe, building licensing solutions for Dynamics 365 F&O with X++ and SQL
 - 🛠️ **Building:** [Shipshape](https://github.com/aakashjariwala/shipshape), a Claude Code skill that makes any repo portfolio-ready, plus my own apps in Next.js and Supabase
 - 🏆 **Certifications:** Professional Scrum Master (PSM I), Dynamics 365 F&O Apps Development (MB-500)  
-- 🔗 **Connect with me:** [Portfolio](https://aakashjariwala.vercel.app) | [LinkedIn](https://www.linkedin.com/in/aakash-jariwala/) | ajariwala7@gmail.com  
+- 🔗 **Connect with me:** [Portfolio](https://aakashjariwala.com) | [LinkedIn](https://www.linkedin.com/in/aakash-jariwala/) | ajariwala7@gmail.com  
 
 ## 😸 GitHub Highlights
 
